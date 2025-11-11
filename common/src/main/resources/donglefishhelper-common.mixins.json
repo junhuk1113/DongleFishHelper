@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "package": "net.pmkjun.donglefishhelper.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "client": [
+    "BossBarHudAccessor",
+    "ChatMixin",
+    "ClientPacketListenerMixin",
+    "McMixin"
+  ],
+  "mixins": [
+    "bossbarMixin",
+    "ChestMenuMixin",
+    "FishingMixin",
+    "ItemPickupMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

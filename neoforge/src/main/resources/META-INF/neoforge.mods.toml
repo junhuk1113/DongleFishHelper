@@ -1,0 +1,32 @@
+modLoader = "javafml"
+loaderVersion = "[2,)"
+#issueTrackerURL = ""
+license = "MIT"
+
+[[mods]]
+modId = "donglefishhelper"
+version = "${version}"
+displayName = "DongleFishHelper"
+authors = "PMKJun"
+description = '''
+
+'''
+#logoFile = ""
+
+[[dependencies.donglefishhelper]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.donglefishhelper]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.4,)"
+ordering = "NONE"
+side = "BOTH"
+
+
+[[mixins]]
+config = "donglefishhelper.mixins.json"

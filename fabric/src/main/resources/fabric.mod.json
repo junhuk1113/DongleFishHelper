@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "donglefishhelper",
+  "version": "${version}",
+  "name": "DongleFishHelper",
+  "description": "동글랜드 낚시 시스템에 대응하는 낚시 편의성 모드입니다!",
+  "authors": [
+    "PMKJun"
+  ],
+  "contributors": [
+    "PrayMayer_","hun0325"
+  ],
+  "contact": {
+    "homepage": ""
+  },
+  "license": "MIT",
+  "icon": "assets/donglefishhelper/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.pmkjun.donglefishhelper.fabric.DonglefishhelperFabric"
+    ]
+  },
+  "mixins": [
+    "donglefishhelper-common.mixins.json",
+    "donglefishhelper.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.3",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "another-mod": "*"
+  }
+}

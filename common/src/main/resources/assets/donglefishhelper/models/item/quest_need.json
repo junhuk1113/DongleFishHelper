@@ -1,0 +1,6 @@
+{
+"parent": "minecraft:item/generated",
+"textures": {
+"layer0": "donglefishhelper:item/quest_need"
+}
+}
